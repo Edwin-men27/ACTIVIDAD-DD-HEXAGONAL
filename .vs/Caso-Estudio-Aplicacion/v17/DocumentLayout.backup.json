@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kevins\\Documents\\ProyectoDesarrollo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF3C2A8-15D9-4A41-8DA5-D9C7852A2B40}|Caso-Estudio-Aplicacion\\Caso-Estudio-Aplicacion.csproj|c:\\users\\kevins\\documents\\proyectodesarrollo\\caso-estudio-aplicacion\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2DF3C2A8-15D9-4A41-8DA5-D9C7852A2B40}|Caso-Estudio-Aplicacion\\Caso-Estudio-Aplicacion.csproj|solutionrelative:caso-estudio-aplicacion\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF3C2A8-15D9-4A41-8DA5-D9C7852A2B40}|Caso-Estudio-Aplicacion\\Caso-Estudio-Aplicacion.csproj|c:\\users\\kevins\\documents\\proyectodesarrollo\\caso-estudio-aplicacion\\caso-estudio-aplicacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2DF3C2A8-15D9-4A41-8DA5-D9C7852A2B40}|Caso-Estudio-Aplicacion\\Caso-Estudio-Aplicacion.csproj|solutionrelative:caso-estudio-aplicacion\\caso-estudio-aplicacion.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DF3C2A8-15D9-4A41-8DA5-D9C7852A2B40}|Caso-Estudio-Aplicacion\\Caso-Estudio-Aplicacion.csproj|c:\\users\\kevins\\documents\\proyectodesarrollo\\caso-estudio-aplicacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DF3C2A8-15D9-4A41-8DA5-D9C7852A2B40}|Caso-Estudio-Aplicacion\\Caso-Estudio-Aplicacion.csproj|solutionrelative:caso-estudio-aplicacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Kevins\\Documents\\ProyectoDesarrollo\\Caso-Estudio-Aplicacion\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Caso-Estudio-Aplicacion\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Kevins\\Documents\\ProyectoDesarrollo\\Caso-Estudio-Aplicacion\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Caso-Estudio-Aplicacion\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-01T00:59:22.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kevins\\Documents\\ProyectoDesarrollo\\Caso-Estudio-Aplicacion\\Program.cs",
+              "RelativeDocumentMoniker": "Caso-Estudio-Aplicacion\\Program.cs",
+              "ToolTip": "C:\\Users\\Kevins\\Documents\\ProyectoDesarrollo\\Caso-Estudio-Aplicacion\\Program.cs",
+              "RelativeToolTip": "Caso-Estudio-Aplicacion\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T08:06:24.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Caso-Estudio-Aplicacion.csproj",
+              "DocumentMoniker": "C:\\Users\\Kevins\\Documents\\ProyectoDesarrollo\\Caso-Estudio-Aplicacion\\Caso-Estudio-Aplicacion.csproj",
+              "RelativeDocumentMoniker": "Caso-Estudio-Aplicacion\\Caso-Estudio-Aplicacion.csproj",
+              "ToolTip": "C:\\Users\\Kevins\\Documents\\ProyectoDesarrollo\\Caso-Estudio-Aplicacion\\Caso-Estudio-Aplicacion.csproj",
+              "RelativeToolTip": "Caso-Estudio-Aplicacion\\Caso-Estudio-Aplicacion.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-30T07:15:53.355Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
