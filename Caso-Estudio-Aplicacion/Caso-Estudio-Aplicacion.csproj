@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Caso_Estudio_Aplicacion</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="App\Application\Aplicacion\Dto\Command\" />
+    <Folder Include="App\Application\Aplicacion\Mapper\" />
+    <Folder Include="App\Application\Aplicacion\Dto\Response\" />
+    <Folder Include="App\Application\Aplicacion\Dto\Query\" />
+    <Folder Include="App\Application\Aplicacion\Service\" />
+    <Folder Include="App\Application\Aplicacion\Port\In\" />
+    <Folder Include="App\Application\Aplicacion\Port\Out\" />
+    <Folder Include="App\Application\Users\" />
+    <Folder Include="App\Domain\Aplicacion\Entity\" />
+    <Folder Include="App\Domain\Aplicacion\Event\" />
+    <Folder Include="App\Domain\Aplicacion\Exception\" />
+    <Folder Include="App\Domain\Aplicacion\ValueObject\" />
+    <Folder Include="App\Domain\Users\" />
+    <Folder Include="App\Domain\Shared\" />
+    <Folder Include="App\Infraestructure\Adapters\Database-EntityFramework\Model\" />
+    <Folder Include="App\Infraestructure\Adapters\Security\" />
+    <Folder Include="App\Infraestructure\Adapters\Database-EntityFramework\UnitOfWork\" />
+    <Folder Include="App\Infraestructure\Adapters\Database-EntityFramework\Repository\" />
+    <Folder Include="App\Infraestructure\Entrypoint-Rest\Aplicacion\Controller\" />
+    <Folder Include="App\Infraestructure\Entrypoint-Rest\Aplicacion\Mapper\" />
+    <Folder Include="App\Infraestructure\Entrypoint-Rest\Aplicacion\Response\" />
+    <Folder Include="App\Infraestructure\Entrypoint-Rest\Aplicacion\Request\" />
+    <Folder Include="App\Infraestructure\Entrypoint-Rest\Common-ErrorHandler\" />
+    <Folder Include="App\Infraestructure\Entrypoint-Rest\Users\" />
+    <Folder Include="App\Infraestructure\Providers\" />
+    <Folder Include="database-migrations\" />
+    <Folder Include="routes\" />
+    <Folder Include="postman\" />
+    <Folder Include="tests\Feature\Aplicacion\" />
+    <Folder Include="tests\Feature\Users\" />
+    <Folder Include="tests\Unit\Domain-Aplicacion\" />
+    <Folder Include="tests\Unit\Infrastructure\" />
+  </ItemGroup>
+
+</Project>
